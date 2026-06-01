@@ -1,0 +1,24 @@
+# Core LLM / model-agnostic routing
+litellm>=1.40.0
+
+# LangChain ecosystem
+langchain>=0.2.0
+langchain-chroma>=0.1.0
+langchain-community>=0.2.0
+langchain-huggingface>=0.0.3
+langchain-openai>=0.1.0
+langchain-text-splitters>=0.2.0
+
+# Vector store backend
+chromadb>=0.5.0
+
+# Local embeddings (HuggingFace)
+sentence-transformers>=3.0.0
+
+# Gradio dashboard
+gradio>=4.40.0
+
+# Data / utilities
+pandas>=2.0.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
